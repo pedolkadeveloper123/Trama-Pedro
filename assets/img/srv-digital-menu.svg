@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#F4EFE6"/>
+  <rect x="195" y="42" width="250" height="336" rx="28" fill="#141413"/>
+  <rect x="211" y="64" width="218" height="292" rx="18" fill="#FFFDF9"/>
+  <rect x="229" y="86" width="182" height="68" rx="12" fill="#E85D3F"/>
+  <text x="247" y="122" font-family="sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">CARDÁPIO &amp; CATÁLOGO</text>
+  <text x="247" y="140" font-family="sans-serif" font-size="11" fill="#FDE6DF">Interativo + PDF para WhatsApp</text>
+  <rect x="229" y="172" width="120" height="12" rx="6" fill="#141413"/>
+  <rect x="369" y="172" width="42" height="12" rx="6" fill="#2E6F5E"/>
+  <rect x="229" y="202" width="136" height="12" rx="6" fill="#141413"/>
+  <rect x="369" y="202" width="42" height="12" rx="6" fill="#2E6F5E"/>
+  <rect x="229" y="232" width="110" height="12" rx="6" fill="#141413"/>
+  <rect x="369" y="232" width="42" height="12" rx="6" fill="#2E6F5E"/>
+  <rect x="229" y="278" width="182" height="46" rx="12" fill="#141413"/>
+  <text x="262" y="306" font-family="sans-serif" font-size="12" font-weight="700" fill="#F6F3EC">Pedir pelo WhatsApp</text>
+</svg>

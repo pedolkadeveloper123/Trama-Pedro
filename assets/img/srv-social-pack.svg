@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#EFECE4"/>
+  <rect x="76" y="54" width="210" height="270" rx="18" fill="#141413"/>
+  <circle cx="122" cy="100" r="16" fill="#E85D3F"/>
+  <rect x="106" y="138" width="142" height="16" rx="8" fill="#F6F3EC"/>
+  <rect x="106" y="166" width="110" height="12" rx="6" fill="#7D7B74"/>
+  <rect x="106" y="210" width="150" height="82" rx="12" fill="#262522"/>
+  <path d="M126 266L164 234L198 258L234 226" stroke="#D9F99D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="314" y="88" width="250" height="246" rx="18" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+  <rect x="338" y="114" width="90" height="24" rx="12" fill="#E85D3F"/>
+  <text x="352" y="130" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">CARROSSEL</text>
+  <rect x="338" y="156" width="194" height="16" rx="8" fill="#141413"/>
+  <rect x="338" y="182" width="160" height="12" rx="6" fill="#8C8980"/>
+  <rect x="338" y="204" width="176" height="12" rx="6" fill="#8C8980"/>
+  <rect x="338" y="246" width="118" height="38" rx="19" fill="#141413"/>
+  <text x="364" y="270" font-family="sans-serif" font-size="12" font-weight="700" fill="#F6F3EC">Ver prévia →</text>
+</svg>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trama.pedro — Estúdio &amp; Loja Criativa de Comunicação Visual</title>
+  <meta name="description" content="Criatividade, design e comunicação visual sem complicação. Escolha seu pacote, explique sua ideia e fale direto com o Pedro." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="trama.pedro página inicial">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 18C8 10 14 6 20 7C17 13 13 17 6 19" stroke="#E85D3F" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="2.4" fill="#F6F3EC"/>
+          </svg>
+        </span>
+        <span>trama<span class="brand-dot">.</span>pedro</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#comparativo">Comparar pacotes</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#sobre">Quem faz</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="open-cart-btn">
+          <span>Meu pedido</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero + Natural Welcome -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>Agenda aberta • Atendimento direto com o Pedro</span>
+          </div>
+          <h1>
+            E aí, o que a gente vai <span class="highlight">tirar do papel</span> hoje?
+          </h1>
+          <p class="hero-lead">
+            Design, criativos para anúncios e comunicação visual com personalidade para pequenos negócios, lojas e profissionais que querem aparecer bem — sem papo complicado de agência.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalogo" class="btn btn-primary">Explorar catálogo de serviços</a>
+            <a href="#" data-wa-general target="_blank" rel="noopener" class="btn btn-outline">
+              Chamar o Pedro no WhatsApp
+            </a>
+          </div>
+          <div class="hero-notes">
+            <span>✓ Preços claros na tela</span>
+            <span>✓ Entrega rápida e organizada</span>
+            <span>✓ Você fala direto com quem cria</span>
+          </div>
+        </div>
+
+        <!-- Personal Welcome Card -->
+        <aside class="welcome-card" aria-label="Mensagem de boas-vindas do Pedro">
+          <div class="welcome-header">
+            <div class="pedro-avatar">P.</div>
+            <div class="welcome-meta">
+              <strong>Oi, eu sou o Pedro</strong>
+              <span>Criador por trás da trama.pedro</span>
+            </div>
+          </div>
+          <p>
+            Se você entrou aqui procurando uma agência cheia de termos difíceis e promessas milagrosas, talvez eu não seja a pessoa certa.
+          </p>
+          <p>
+            Agora, se você quer alguém prático, observador e criativo para transformar o que você vende em peças visuais bonitas, claras e com a cara do seu negócio, chega mais. Você escolhe o pacote aqui na loja ou me explica sua ideia — e eu cuido da parte criativa.
+          </p>
+          <div class="welcome-signature">
+            <span class="tag-pill">Sem robô no atendimento</span>
+            <a href="#briefing" style="font-weight: 700; text-decoration: underline;">Me conta sua ideia →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="section section-alt" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Loja Criativa</span>
+            <h2>Escolha o que faz sentido para o seu momento</h2>
+            <p class="section-sub">
+              Selecione um pacote para montar seu pedido ou clique em WhatsApp se quiser tirar uma dúvida rápida antes.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filtrar serviços">
+          <button type="button" class="filter-btn active" data-filter="all">Todos os serviços</button>
+          <button type="button" class="filter-btn" data-filter="social">Redes Sociais</button>
+          <button type="button" class="filter-btn" data-filter="ads">Anúncios &amp; Tráfego</button>
+          <button type="button" class="filter-btn" data-filter="comercial">Material Comercial</button>
+          <button type="button" class="filter-btn" data-filter="branding">Identidade Visual</button>
+          <button type="button" class="filter-btn" data-filter="recorrente">Mensal</button>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid">
+          <!-- Renderizado via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Package Comparison -->
+    <section class="section" id="comparativo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Comparativo Rápido</span>
+            <h2>Qual formato combina mais com o seu ritmo?</h2>
+            <p class="section-sub">
+              Compare lado a lado as três opções mais escolhidas para começar sem erro.
+            </p>
+          </div>
+        </div>
+
+        <div class="compare-wrapper">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>O que está incluído</th>
+                <th>Pack Start Instagram<br><small style="font-weight: 400; opacity: 0.85;">R$ 290 • Entrada</small></th>
+                <th>Sprint de Campanha<br><small style="font-weight: 400; opacity: 0.85;">R$ 490 • Pontual</small></th>
+                <th>Plano Criativo Contínuo<br><small style="font-weight: 400; color: #D9F99D;">R$ 1.190/mês • Recorrente</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Indicado para</strong></td>
+                <td>Testar o trabalho e organizar o feed</td>
+                <td>Lançamento, promoção ou evento</td>
+                <td>Constância semanal sem dor de cabeça</td>
+              </tr>
+              <tr>
+                <td><strong>Artes para Feed / Carrossel</strong></td>
+                <td>4 peças</td>
+                <td>4 peças temáticas</td>
+                <td>16 peças no mês</td>
+              </tr>
+              <tr>
+                <td><strong>Stories comerciais</strong></td>
+                <td>2 sequências</td>
+                <td>4 stories de oferta</td>
+                <td>12 stories no mês</td>
+              </tr>
+              <tr>
+                <td><strong>Material extra</strong></td>
+                <td>Legendas + CTA</td>
+                <td>1 Flyer digital/impresso</td>
+                <td>4 criativos para anúncios</td>
+              </tr>
+              <tr>
+                <td><strong>Prazo de entrega</strong></td>
+                <td>Até 3 dias úteis</td>
+                <td>Até 4 dias úteis</td>
+                <td>Lotes semanais</td>
+              </tr>
+              <tr>
+                <td><strong>Próximo passo</strong></td>
+                <td><button type="button" class="btn btn-outline btn-sm" data-compare-add="pack-start-instagram">Escolher Start</button></td>
+                <td><button type="button" class="btn btn-outline btn-sm" data-compare-add="sprint-campanha">Escolher Sprint</button></td>
+                <td><button type="button" class="btn btn-accent btn-sm" data-compare-add="combo-recorrente">Escolher Mensal</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Honest Conceptual Labelling) -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Vitrine de Direção Visual</span>
+            <h2>Exemplos do tipo de trabalho que criamos juntos</h2>
+            <p class="section-sub">
+              Transparência em primeiro lugar: os estudos abaixo são <strong>projetos conceituais</strong> criados por mim para demonstrar estética, organização visual e abordagem comercial.
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Renderizado via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Who is Behind Section -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="about-box">
+          <div>
+            <span class="section-kicker" style="color: var(--accent-highlight);">Quem está por trás</span>
+            <h2>Uma marca com rosto, critério e vontade real de fazer acontecer.</h2>
+            <p>
+              Criei a <strong>trama.pedro</strong> porque percebi que muita gente desiste de divulgar bem o próprio trabalho por dois motivos: ou esbarra em agências caras e distantes, ou tenta fazer tudo sozinha no improviso e sente que o visual não passa confiança.
+            </p>
+            <p>
+              Meu jeito de trabalhar é direto: observo o que torna o seu negócio interessante, organizo a mensagem de forma clara e transformo isso em peças que dão orgulho de publicar. Não precisa ter um briefing perfeito — às vezes, a melhor ideia começa numa conversa simples.
+            </p>
+            <div style="margin-top: 1.5rem;">
+              <a href="#" data-wa-general target="_blank" rel="noopener" class="btn btn-accent">
+                Conversar direto com o Pedro
+              </a>
+            </div>
+          </div>
+
+          <div class="principles-list">
+            <div class="principle-item">
+              <strong>01. Criatividade com pé no chão</strong>
+              <span>Peça bonita que ninguém entende não vende. O foco é unir estética atual com clareza comercial.</span>
+            </div>
+            <div class="principle-item">
+              <strong>02. Processo leve e previsível</strong>
+              <span>Você sabe exatamente o que vai receber, quanto custa e quando fica pronto antes mesmo de começar.</span>
+            </div>
+            <div class="principle-item">
+              <strong>03. Proximidade de verdade</strong>
+              <span>Cada projeto passa diretamente pelas minhas mãos, com atenção aos detalhes do seu público.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="section section-alt" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Passo a Passo</span>
+            <h2>Como funciona da escolha até a entrega</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Você escolhe o pacote</h3>
+            <p>Adiciona o serviço desejado no seu pedido ou envia uma ideia personalizada pelo formulário.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Alinhamento rápido</h3>
+            <p>A gente conversa no WhatsApp, você me manda logo, fotos ou referências e confirma o pagamento.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Criação e prévia</h3>
+            <p>Desenvolvo as peças com foco no seu objetivo e envio tudo organizado para você revisar.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3>Ajustes e entrega final</h3>
+            <p>Fazemos os ajustes necessários e você recebe os arquivos prontos para publicar ou anunciar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ + Direct Briefing Contact -->
+    <section class="section" id="faq">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-kicker">Perguntas Frequentes</span>
+          <h2 style="font-family: var(--font-display); font-size: 2rem; margin: 0 0 1.4rem;">Antes de fechar, tire suas dúvidas</h2>
+          <div class="faq-list" id="faq-list">
+            <!-- Renderizado via js/app.js -->
+          </div>
+        </div>
+
+        <div class="brief-form-card" id="briefing">
+          <span class="section-kicker">Briefing Rápido</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin: 0 0 0.45rem;">
+            Me conta o que você está imaginando
+          </h3>
+          <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0 0 1.35rem;">
+            Preencha os campos abaixo e eu já recebo tudo estruturado no WhatsApp para te responder com agilidade.
+          </p>
+
+          <form class="form-grid" id="direct-brief-form">
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="brief-name">Seu nome</label>
+                <input type="text" id="brief-name" placeholder="Ex.: Mariana" required />
+              </div>
+              <div class="field-group">
+                <label for="brief-niche">Seu negócio ou área</label>
+                <input type="text" id="brief-niche" placeholder="Ex.: Loja de roupas, clínica..." required />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="brief-goal">O que você precisa agora?</label>
+              <select id="brief-goal"></select>
+            </div>
+
+            <div class="field-group">
+              <label for="brief-idea">Explica rapidinho sua ideia ou objetivo</label>
+              <textarea id="brief-idea" rows="3" placeholder="Ex.: Quero divulgar uma promoção de fim de semana no Instagram e preciso de artes para feed e stories."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%;">
+              Enviar para o WhatsApp do Pedro →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">trama<span style="color: var(--accent-primary);">.</span>pedro</div>
+          <p style="font-size: 0.92rem; max-width: 38ch; margin: 0 0 0.8rem;">
+            Estúdio criativo independente de mídia, publicidade e design. Ideias bem resolvidas, comunicação humana e entregas que fazem sentido.
+          </p>
+          <span id="footer-city" style="font-size: 0.84rem; color: #9C988E;"></span>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogo">Catálogo de serviços</a></li>
+            <li><a href="#comparativo">Comparar pacotes</a></li>
+            <li><a href="#portfolio">Projetos conceituais</a></li>
+            <li><a href="#sobre">Quem está por trás</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato direto</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-wa-general target="_blank" rel="noopener">WhatsApp comercial</a></li>
+            <li><a href="#" id="footer-ig-link" target="_blank" rel="noopener">@trama.pedro</a></li>
+            <li><a href="#" id="footer-email-link">oi@trama.pedro.br</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 trama.pedro — Criado por Pedro. Todos os direitos reservados.</span>
+        <span>Atendimento humano • Sem complicação.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Checkout / Order Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="checkout-drawer" id="checkout-drawer" aria-label="Resumo do pedido">
+    <div class="drawer-header">
+      <h3>Seu pedido criativo</h3>
+      <button type="button" class="close-drawer" id="close-cart-btn" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="cart-items-list" id="cart-items-list"></div>
+
+      <form class="form-grid" id="checkout-form">
+        <div class="field-group">
+          <label for="checkout-name">Seu nome</label>
+          <input type="text" id="checkout-name" placeholder="Como posso te chamar?" required />
+        </div>
+        <div class="field-group">
+          <label for="checkout-business">Nome do seu negócio / Instagram</label>
+          <input type="text" id="checkout-business" placeholder="Ex.: @minhaloja" />
+        </div>
+        <div class="field-group">
+          <label for="checkout-notes">Algum detalhe ou prazo importante?</label>
+          <textarea id="checkout-notes" rows="3" placeholder="Me conta brevemente o que você precisa..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-accent" style="width: 100%;">
+          Finalizar pedido no WhatsApp →
+        </button>
+      </form>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="total-line">
+        <span>Investimento estimado</span>
+        <span id="cart-total">R$ 0</span>
+      </div>
+      <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">
+        Ao clicar em finalizar, você abre o WhatsApp com seu pedido pronto para alinharmos o início.
+      </p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/store-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#141413"/>
+  <path d="M12 28C15 20 22 15 28 16C25 22 21 26 14 29" stroke="#E85D3F" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="27" cy="27" r="3" fill="#F6F3EC"/>
+  <text x="48" y="28" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="700" font-size="21" letter-spacing="-0.03em" fill="#141413">trama<tspan fill="#E85D3F">.</tspan>pedro</text>
+</svg>

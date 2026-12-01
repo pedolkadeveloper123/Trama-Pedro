@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#181817"/>
+  <circle cx="510" cy="100" r="120" fill="#E85D3F" fill-opacity="0.18"/>
+  <rect x="92" y="64" width="220" height="292" rx="22" fill="#F6F3EC"/>
+  <rect x="116" y="92" width="172" height="130" rx="14" fill="#E85D3F"/>
+  <path d="M150 176L194 128L230 162L254 140" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="116" y="242" width="144" height="16" rx="8" fill="#141413"/>
+  <rect x="116" y="268" width="112" height="12" rx="6" fill="#6F6D66"/>
+  <rect x="116" y="302" width="172" height="32" rx="16" fill="#141413"/>
+  <rect x="348" y="102" width="200" height="104" rx="16" fill="#252422" stroke="#3B3A36" stroke-width="1.5"/>
+  <text x="372" y="140" font-family="sans-serif" font-size="12" font-weight="700" fill="#D9F99D">GANCHO + OFERTA</text>
+  <text x="372" y="166" font-family="sans-serif" font-size="13" fill="#E5E2DA">Feed 4:5 + Story 9:16</text>
+  <text x="372" y="186" font-family="sans-serif" font-size="12" fill="#9C988E">Variações para teste A/B</text>
+  <rect x="348" y="226" width="200" height="96" rx="16" fill="#252422" stroke="#3B3A36" stroke-width="1.5"/>
+  <text x="372" y="264" font-family="sans-serif" font-size="12" font-weight="700" fill="#E85D3F">COPY PRONTA</text>
+  <text x="372" y="290" font-family="sans-serif" font-size="13" fill="#E5E2DA">Headline + CTA direto</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#EAE5D9"/>
+  <rect x="74" y="68" width="246" height="284" rx="20" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+  <circle cx="144" cy="144" r="36" fill="#141413"/>
+  <path d="M132 146L144 132L158 148L144 160Z" fill="#E85D3F"/>
+  <text x="110" y="216" font-family="sans-serif" font-size="24" font-weight="700" fill="#141413">Aa Bb Cc</text>
+  <rect x="110" y="242" width="174" height="12" rx="6" fill="#8A867C"/>
+  <rect x="110" y="276" width="44" height="44" rx="10" fill="#141413"/>
+  <rect x="164" y="276" width="44" height="44" rx="10" fill="#E85D3F"/>
+  <rect x="218" y="276" width="44" height="44" rx="10" fill="#2E6F5E"/>
+  <rect x="348" y="94" width="218" height="114" rx="18" fill="#141413"/>
+  <text x="374" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#F6F3EC">MANUAL DE USO</text>
+  <text x="374" y="164" font-family="sans-serif" font-size="12" fill="#B5B0A4">Logo principal, reduzida, cores e tipografia</text>
+  <rect x="348" y="228" width="218" height="104" rx="18" fill="#2E6F5E"/>
+  <text x="374" y="272" font-family="sans-serif" font-size="14" font-weight="700" fill="#F6F3EC">KIT DE APLICAÇÃO</text>
+  <text x="374" y="298" font-family="sans-serif" font-size="12" fill="#DCECE7">Avatar, capa e templates editáveis</text>
+</svg>

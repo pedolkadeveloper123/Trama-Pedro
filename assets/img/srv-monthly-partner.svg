@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#EFECE4"/>
+  <rect x="76" y="62" width="488" height="296" rx="24" fill="#141413"/>
+  <rect x="108" y="96" width="134" height="28" rx="14" fill="#E85D3F"/>
+  <text x="128" y="114" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">RECORRÊNCIA</text>
+  <text x="108" y="168" font-family="sans-serif" font-size="26" font-weight="700" fill="#F6F3EC">Criativo Contínuo</text>
+  <text x="108" y="198" font-family="sans-serif" font-size="14" fill="#B6B2A8">Entregas semanais sem precisar reexplicar sua marca toda vez.</text>
+  <rect x="108" y="234" width="136" height="84" rx="14" fill="#232220"/>
+  <text x="126" y="268" font-family="sans-serif" font-size="18" font-weight="700" fill="#D9F99D">16 artes</text>
+  <text x="126" y="292" font-family="sans-serif" font-size="12" fill="#B6B2A8">Feed + Carrossel</text>
+  <rect x="260" y="234" width="136" height="84" rx="14" fill="#232220"/>
+  <text x="278" y="268" font-family="sans-serif" font-size="18" font-weight="700" fill="#F6F3EC">12 stories</text>
+  <text x="278" y="292" font-family="sans-serif" font-size="12" fill="#B6B2A8">Sequências de venda</text>
+  <rect x="412" y="234" width="120" height="84" rx="14" fill="#232220"/>
+  <text x="430" y="268" font-family="sans-serif" font-size="18" font-weight="700" fill="#E85D3F">4 ads</text>
+  <text x="430" y="292" font-family="sans-serif" font-size="12" fill="#B6B2A8">Tráfego pago</text>
+</svg>
