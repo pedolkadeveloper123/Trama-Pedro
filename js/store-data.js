@@ -10,7 +10,7 @@ window.STORE_CONFIG = {
   brandName: "trama.pedro",
   ownerName: "Pedro",
   // IMPORTANTE: Substitua pelo seu número real com DDI (55) + DDD + número, só dígitos:
-  whatsappNumber: "5561999999999",
+  whatsappNumber: "5561986193142",
   instagramHandle: "@trama.pedro",
   instagramUrl: "https://instagram.com/",
   email: "oi@trama.pedro.br",
